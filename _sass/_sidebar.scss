@@ -145,6 +145,14 @@
   }
 }
 
+.author__details {
+  list-style: none;
+  margin: .5em 0;
+  padding: 0;
+
+  li { margin-bottom: .2em; }
+}
+
 .author__urls-wrapper {
   position: relative;
   display: table-cell;

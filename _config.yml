@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Jianing Chen"
-description              : "🔬 Researching 3DV, VLM \n🎮 Enjoying games, anime"
+description              : "3D Vision, Embodied AI"
 repository               : "EchoPickle/EchoPickle.github.io"
 google_scholar_stats_use_cdn : false
 
@@ -24,7 +24,8 @@ author:
   name             : "JianingChen (陈佳宁)"
   avatar           : "images/photo.jpg"
   bio              : "CS @ 🇭🇰PolyU"
-  location         : "Beijing, China"
+  interests        : "games, anime"
+  location         : "Hong Kong"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=5LrKbhcAAAAJ"
